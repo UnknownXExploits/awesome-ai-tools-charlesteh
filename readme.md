@@ -4,7 +4,7 @@
 
 > A curated list of Artificial Intelligence Top Tools
 >
-> Feel free to contribute and also submit your AI tools on [awesomeaitools.com](https://awesomeaitools.com/?utm_source=gitawesomeaitools)
+> Feel free to contribute and also submit your AI tools to my directories free with this secret link [awesomeaitools.com](https://awesomeaitools.com/submit-a-tool-for-free?utm_source=gitawesomeaitools)
 
 Welcome to my curated list of Awesome AI Tools! To feature your product here, just submit your PR to this repo! Please refrain from submitting big brands such as ChatGPT, Jasper AI, Gemini, etc. They don't need any more exposure. We are here to help solopreneurs, indie hackers, and side-projects grow instead.
 
