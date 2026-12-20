@@ -20,6 +20,7 @@ Created by [Charles Teh](https://x.com/charlestehio), founder of Awesome AI Tool
 - [Prompt Generator](https://trypromptgenerator.com/) - Writes prompts in the syntax of the AI tool you pick (ChatGPT, Claude, Gemini, Midjourney, Nano Banana, Veo, Sora and more); 10 free prompts a day without an account
 - [Coda One](https://www.codaone.ai/) - Free AI detector with no signup or daily limit, plus an AI humanizer, rewriter and grammar checker.
 - [GuruTrans](https://gurutrans.app/) - AI translation and text tools in your browser: translate, rewrite tone, convert Morse, ASCII or binary
+- [ReadHandwriting](https://readhandwriting.com/) - Batch handwriting-to-Word (.docx) converter for 10–100 page manuscripts, cursive letters, and scanned PDFs with `[unclear]` flagging and 24h edge deletion; 1 free preview/day, $9.90 per 100 pages pay-once.
 
 ## Visual AI (Image/Video Generation, Editing)
 - [ReelAI](https://tryreelai.com/) - Create short AI videos from photos using preset effects; paid.
