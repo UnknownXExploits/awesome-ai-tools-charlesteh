@@ -97,6 +97,7 @@ Created by [Charles Teh](https://x.com/charlestehio), founder of Awesome AI Tool
 - [Orkas](https://orkas.ai/?source=gh_charlesteh) - MIT-licensed desktop AI workspace for macOS and Windows, with specialist agents for research, documents and slides around local project files and a choice of model provider.
 - [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Free multilingual clinical & nutrition reference with 5 installable SKILL.md agent skills, a zero-auth Remote MCP server (https://healthvietnam.com/mcp), and 16 browser-private clinical calculators.
 - [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
+- [Seb AI](https://sebaioffical.lovable.app) - Free AI chat, no sign-up. Free models S1 Mini, S1, S1 Pro, S2, Coder, S3; premium S4/S4.1. API with tools and reasoning, all models trained by Seb AI Inc.
 
 ## Marketing/Branding  
 - [Shakespeare](https://www.shakespeare.ai/) - Revolutionizing marketing with AI precision
